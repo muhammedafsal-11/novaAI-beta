@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            🤖 <span>Nova AI</span>
+
+        </div>
+
+        <button id="newChatBtn">
+
+            + New Chat
+
+        </button>
+
+ <input
+    type="text"
+    id="searchChat"
+    placeholder="🔍 Search chats...">
+
+        <div id="history" class="history">
+
+            <!-- Chats will be added here -->
+
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="chat-container">
+
+       <header class="chat-header">
+
+    <div>
+
+        <h2>Nova AI</h2>
+
+        <small>🟢 Online</small>
+
+    </div>
+
+    <button class="header-btn" id="themeToggle">
+    🌙 Dark Theme
+</button>
+<button class="header-btn" id="exportChat">
+    📄 Export
+</button>
+
+</header>
+
+        <div id="chatBox" class="chat-box">
+
+            <!-- Messages appear here -->
+
+        </div>
+
+        <div class="chat-input">
+
+    <textarea
+        id="message"
+        rows="1"
+        placeholder="Message Nova AI..."></textarea>
+
+    <button
+        id="uploadButton"
+        title="Upload File">
+        📎
+    </button>
+
+    <input
+        type="file"
+        id="fileInput"
+        hidden>
+
+    <button
+        id="sendButton"
+        title="Send">
+        ➤
+    </button>
+
+</div>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
